@@ -67,7 +67,7 @@
     "prettier": "3.10.3",
     "secretlint": "^14.0.1",
     "semantic-release": "^25.0.5",
-    "tstyche": "^7.2.5",
+    "tstyche": "^8.0.0",
     "typescript": "^6.0.3"
   },
   "publishConfig": {
